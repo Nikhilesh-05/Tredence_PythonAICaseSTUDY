@@ -1,0 +1,23 @@
+{
+  "epochs": 1,
+  "gate_threshold": 0.01,
+  "best_lambda": 0.02,
+  "best_test_accuracy": 47.78,
+  "runs": [
+    {
+      "lambda": 0.02,
+      "test_accuracy": 47.78,
+      "sparsity_level_percent": 0.0
+    },
+    {
+      "lambda": 0.08,
+      "test_accuracy": 47.55,
+      "sparsity_level_percent": 0.0
+    },
+    {
+      "lambda": 0.28,
+      "test_accuracy": 47.29,
+      "sparsity_level_percent": 0.0
+    }
+  ]
+}
